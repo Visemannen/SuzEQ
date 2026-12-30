@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-look="03" data-stage="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<title>SuzEQ</title>
+<link rel="stylesheet" href="amber.css">
+<script src="frames/Walnut/index.js" defer></script>
+<script src="frames.js" defer></script>
+<script src="tour.js" defer></script>
+<meta name="description" content="Explore SuzEQ, a free 24-band parametric EQ for Windows VST3 hosts. Try six skins in a silent tour and download the installer or source code.">
+<link rel="canonical" href="https://visemannen.github.io/SuzEQ/">
+</head>
+<body>
+<div class="hero" id="top">
+<div class="light" aria-hidden="true"></div>
+<header>
+<a href="#top" class="brand" aria-label="Wiseman"><svg viewBox="0 0 42 32" width="36" height="28" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><circle cx="11" cy="12" r="9"/><circle cx="31" cy="12" r="9"/><path d="M2 28H40M9 12h4m16 0h4"/></svg>Wiseman</a>
+
+<div class="links"><a href="#learn">Inside SuzEQ</a><a href="guide.html" target="_blank" rel="noopener">User guide ↗</a><a class="download-link" href="#download">Download<svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+</header>
+<main>
+<section class="intro">
+<h1>SuzEQ</h1>
+<p>24-band parametric EQ<span>VST3 &nbsp; / &nbsp; Windows x64</span></p>
+</section>
+<section class="screen" aria-label="Silent capture of the full plug-in">
+<div id="wings"><button aria-label="Previous skin" tabindex="-1"><img fetchpriority="low" alt="" width="1880" height="1040"></button><button aria-label="Next skin" tabindex="-1"><img fetchpriority="low" alt="" width="1880" height="1040"></button></div>
+<button id="film" aria-label="Play silent tour">
+<img id="poster" fetchpriority="high" src="frames/Walnut/body-0.png" alt="Full SuzEQ 2.0 editor in Walnut" width="1880" height="1040">
+<canvas id="editor" width="1880" height="1040" role="img" aria-label="Full SuzEQ 2.0 editor"></canvas>
+</button>
+</section>
+<div class="controls">
+<div class="transport">
+<button id="play" aria-label="Play silent tour"><svg viewBox="0 0 20 20"><path d="M5 2l13 8-13 8z"/></svg></button>
+<div class="topic"><span id="scene">A · Warm strum</span><strong id="topic">Body at 155 Hz</strong></div>
+<input type="range" id="seek" min="0" max="1" value="0" aria-label="Position in the silent tour">
+<time id="clock"></time>
+</div>
+<div class="selector" role="group" aria-label="Choose a skin">
+<div class="choices">
+<button id="prev" aria-label="Previous skin"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div id="swatches"></div>
+<button id="next" aria-label="Next skin"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<span id="skinName" aria-live="polite">Walnut</span>
+</div>
+</div>
+<div class="steps" role="group" aria-label="Tour chapters"></div>
+<p id="note"></p>
+<p id="error" role="alert" hidden>Could not load this capture. Reload the page to try again.</p>
+</main>
+</div>
+<section id="learn" aria-label="Inside SuzEQ" aria-roledescription="carousel">
+<div class="browse">
+<h2>Inside SuzEQ</h2>
+<div class="pager">
+<div id="pagination"></div>
+<button id="back" aria-label="Previous feature"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<button id="forward" aria-label="Next feature"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</div>
+</div>
+<div class="stories" aria-live="polite">
+<article data-clip="voice">
+<div>
+<h3>Make room for a voice.</h3>
+<p>An equalizer changes the balance of bass, midrange and treble. When a guitar masks the words of a song, SuzEQ can soften just the part of the guitar that competes with the voice.</p>
+<p>Up to 24 bands and eight filter shapes cover everything from a gentle lift in the highs to a deep cut at a single frequency.</p>
+</div>
+</article>
+<article data-clip="ring" aria-hidden="true">
+<div>
+<h3>Tame a ringing snare.</h3>
+<p>A snare can have a great attack and a distracting ring. Band Solo lets you hear a narrow slice of the original sound to find the ringing note. SuzEQ can keep that frequency ready for a precise cut.</p>
+<p>The spectrum shows where the energy in your sound sits. Freeze holds a moment on screen, even after the note fades.</p>
+</div>
+</article>
+<article data-clip="sides" aria-hidden="true">
+<div>
+<h3>Soften the sides.</h3>
+<p>A wide reverb can sound too bright while the vocal in the centre sounds just right. A Side band can soften that brightness while leaving a perfectly centred voice alone.</p>
+<p>Each band can shape both channels together (Stereo), their average (Mid) or half the difference between them (Side). An instrument can be present in both Mid and Side.</p>
+</div>
+</article>
+<article data-clip="warmth" aria-hidden="true">
+<div>
+<h3>Give bass more presence.</h3>
+<p>Saturation rounds peaks and adds related tones called harmonics. That can help a bass line come through on small speakers. The original and coloured sounds can be blended.</p>
+<p>Saturation can come before or after the EQ. Up to 16× oversampling helps reduce unwanted tones, at the cost of more processing power and possible delay.</p>
+</div>
+</article>
+<article data-clip="compare" aria-hidden="true">
+<div>
+<h3>Compare two mixes.</h3>
+<p>A louder version can seem better at first. Match Level measures three seconds of the incoming and processed sound. Its preview lowers the louder version so differences in tone are easier to judge.</p>
+<p>Each copy of SuzEQ in a song can keep up to 26 snapshots. Saved pairs make it easy to compare two favourites. Presets carry a sound from one song to another.</p>
+</div>
+</article>
+</div>
+</section>
+<dialog id="format" aria-label="Format and compatibility">
+<div class="bar"><h2>Format and compatibility</h2><button aria-label="Close">×</button></div>
+<p>SuzEQ 2.0 is a free VST® 3 effect for 64-bit Windows hosts. You need a processor with AVX2 and the Microsoft Visual C++ x64 runtime. Setup and removal also require .NET Framework 4.x. No standalone app is included.</p>
+<p>The regular version shares the identity of SuzEQ 1.0. Keep the separate Test plug-ins for projects that use them. Back up your projects, presets and original plug-in. Check sound, automation and export on copies of older songs before saving.</p>
+<p>The silent loop on this page shows the full SuzEQ editor in six skins. The website displays captured frames and processes no audio. VST is a registered trademark of Steinberg Media Technologies GmbH.</p>
+</dialog>
+<dialog id="license" aria-label="Open source and commercial use">
+<div class="bar"><h2>Open source and commercial use</h2><button aria-label="Close">×</button></div>
+<p>SuzEQ is free software under the GNU Affero General Public License, version 3 only (<b>AGPL-3.0-only</b>). The source archive includes the build scripts, the JUCE files used for Windows and the license texts.</p>
+<p><b>Making music.</b> You can use the plug-in at home, in paid sessions and on commercial records. Ordinary mixes and exports remain yours to license to the extent you own them. Using the EQ does not make your songs open source.</p>
+<p><b>Changing the code.</b> You can study and adapt it. You can keep local changes for yourself. If people interact with your modified version over a network, it must prominently offer those users the matching source code free of charge over the network.</p>
+<p><b>Sharing or selling copies.</b> You can give copies away or charge for them. Keep the required credits, notices, warranty information and license text. Mark changes and their dates. Distribute the covered modified work as a whole under the same license. Recipients retain the right to change and share it too.</p>
+<p><b>Sharing a build.</b> Provide the matching source as the license requires. For a download, one way is to offer it alongside the plug-in at no extra charge. Include the code and scripts needed to build your version, including relevant changes to JUCE, the framework the plug-in uses. A link to a different version is not enough.</p>
+<p>Other components have their own notices. The license does not promise a warranty to the extent allowed by law. This is a plain-language guide. The full terms cover other ways to distribute copies, legal notices, patents, liability and what happens if you break the terms.</p>
+<a href="https://opensource.org/license/agpl-3-0" target="_blank" rel="noreferrer">Read the full AGPL version 3 ↗</a>
+</dialog>
+
+<section id="download" aria-labelledby="download-title">
+<div class="release">
+<div class="release-copy">
+<p class="edition">Windows x64 &nbsp; / &nbsp; VST® 3 &nbsp; / &nbsp; 2.0.0</p>
+<h2 id="download-title">Download SuzEQ</h2>
+<p>Choose one way to install the free plug-in. Both downloads include the same 24-band EQ.</p>
+<p class="spec">Requires a 64-bit VST3 host, an AVX2 processor and the Microsoft Visual C++ x64 runtime.</p>
+</div>
+<div class="packages">
+<a class="package primary" href="https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/Install-SuzEQ.exe">
+<span>Windows installer<small>Guided setup for all users</small></span><span class="size">EXE · 5.66 MB</span><svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a class="package" href="https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SuzEQ-2.0-Windows-x64-manual.zip">
+<span>Manual installation<small>VST3 folder and illustrated guide</small></span><span class="size">ZIP · 3.87 MB</span><svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<div class="sources">
+<a href="https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SuzEQ-2.0-Source.zip">Source code <span>ZIP · 11.52 MB</span><svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a href="https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SHA256.txt">SHA-256 checksums<svg class="download-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+</div>
+</div>
+</div>
+<details class="upgrade"><summary>Before you install or upgrade</summary>
+<div>
+<p>Close your audio software and back up your projects, presets and previous plug-in. Version 2.0 uses the original SuzEQ plug-in ID. Check older songs on copies first. Keep any Test plug-ins those songs use.</p>
+<p>The installer needs administrator approval and .NET Framework 4.x. It is unsigned, so Windows may show an unknown publisher. If you use the ZIP instead, read README.md and keep the entire SuzEQ.vst3 folder together. Avoid duplicate installations.</p>
+<p>To remove the installer edition, use Windows Settings → Apps → Installed apps. For a manual installation, move the whole SuzEQ.vst3 folder out of your plug-in scan path.</p>
+</div>
+</details>
+<p class="signing">The installer is unsigned. Windows may show an unknown publisher.</p>
+</section>
+
+<footer><span>SuzEQ 2.0 by Wiseman</span><button aria-haspopup="dialog" aria-controls="format">Requirements</button><button aria-haspopup="dialog" aria-controls="license">AGPL-3.0-only</button><a href="https://discord.com/invite/PeJfSu767P" target="_blank" rel="noreferrer">Join Discord ↗</a><a href="guide.html" target="_blank" rel="noopener">User guide ↗</a><a href="https://github.com/Visemannen/SuzEQ" target="_blank" rel="noopener">GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
+</body></html>
