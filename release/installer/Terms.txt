@@ -1,0 +1,18 @@
+SuzEQ 2.0.0  /  Wiseman
+Copyright © 2026 Shaun Wiseman
+
+Windows x64 VST® 3 effect
+VST is a registered trademark of Steinberg Media Technologies GmbH.
+Use an AVX2 processor, a 64-bit VST3 host and the Microsoft Visual C++ x64 runtime. Setup uses the Windows .NET Framework 4.x runtime. This installer is unsigned. Windows may show an unknown publisher.
+
+Before you continue
+Close audio applications. Back up your projects and presets separately. SuzEQ 2.0 uses the original plug-in ID. Open copies of older songs first and check the sound, automation and export. The separate Test versions are not upgraded.
+
+Privacy
+Setup checks local installation folders and file hashes. It does not open your songs, load installed plug-ins or upload data. It installs SuzEQ for all users, with notices and removal tools under Program Files\Wiseman\SuzEQ.
+
+Licence
+SuzEQ is free software under the GNU Affero General Public License, version 3 only (AGPL-3.0-only). You can use, study, modify and redistribute it, including for a fee, subject to the licence below. When sharing binaries, provide the corresponding source as required by the licence. The source and build inputs accompany the release as separate archives. SuzEQ comes without warranty to the extent allowed by law. Third-party components retain their own notices and terms.
+
+Contact Wiseman on Discord
+https://discord.com/invite/PeJfSu767P

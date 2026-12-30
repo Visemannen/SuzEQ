@@ -1,0 +1,131 @@
+SuzEQ 2.0  /  Wiseman
+Windows x64 · VST® 3 · version 2.0.0
+VST is a registered trademark of Steinberg Media Technologies GmbH.
+
+Open Settings and select About SuzEQ to read the AGPLv3 licence
+and third-party notices offline.
+
+Requirements
+Use a 64-bit Windows VST3 host on a processor with AVX2 support.
+The plug-in uses the Microsoft Visual C++ x64 runtime (MSVCP140.dll,
+MSVCP140_ATOMIC_WAIT.dll, VCRUNTIME140.dll and VCRUNTIME140_1.dll).
+If the runtime is missing, use Microsoft's supported x64 redistributable.
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+No standalone application is included.
+
+Help
+Open User Guide.html in your browser for the illustrated offline guide.
+Inside SuzEQ, choose Settings > User Guide or click ? for Quick Help.
+See Third-party notices.txt for component credits and licence texts.
+Community on Discord: https://discord.com/invite/PeJfSu767P
+
+Which version is this?
+The regular SuzEQ 2.0 uses the original SuzEQ plug-in ID. A host may
+open existing songs with 2.0 after the upgrade. Check copies first.
+SuzEQ 1.1 Test and SuzEQ 2.0 Test have separate plug-in IDs. Keep each
+Test version installed while any song uses it. The regular version
+cannot automatically replace a Test instance or inherit its automation.
+All versions share the preset folder. Give new presets distinct names.
+
+Before upgrading
+Back up the original projects, the entire installed SuzEQ plug-in and
+your Documents\SuzEQ\Presets folder. Keep backups outside plug-in scan
+folders. Work on a copy of each song until you have checked the sound,
+automation and export after reopening.
+
+Manual installation from the ZIP
+1. Close audio applications. If SuzEQ is listed in Installed apps,
+   save a copy and remove it there first. Move any previous manual copy
+   outside all scan folders. Keep the separate Test plug-ins in place.
+2. Extract the archive. Copy the entire SuzEQ.vst3 folder, including
+   Contents, to ONE location. Never copy just the file inside.
+   For all users, use %CommonProgramFiles%\VST3 (admin approval needed).
+   For your account only, first check that your host scans
+   %LOCALAPPDATA%\Programs\Common\VST3. If it does, paste this path
+   into File Explorer and create any missing folders under your local
+   profile. This copy needs no system installation. If your host cannot
+   use this location, ask an administrator to install for all users.
+   Do not add a second copy if a system installation already exists.
+3. Rescan VST3 plug-ins in the host. Open SuzEQ and check the version
+   in About SuzEQ. The host may display 2.0.0.
+4. Open a copy of a song. Check its output at low level. Save under a
+   new name, reopen and compare the same passage with the original export
+   at the same sample rate and buffer size.
+
+New in 2.0
+• Click a band point, or Shift-click an active band number. Choose
+  Stereo for both channels, Mid for their sum, or Side for their
+  difference. A centred voice can be mostly Mid. A wide reverb often
+  has Side content. Identical channels have no Side.
+• Hold Solo to hear that part of the input. Drag sideways to sweep.
+  Release to keep the frequency. Escape cancels. Holding still makes
+  no edit. With Solo focused, hold Enter for a keyboard preview.
+• Release Solo before recording or real-time export. Offline rendering
+  ignores Solo. It is never stored in a song, preset or snapshot.
+• A band remembers its channel in presets, snapshots and the song.
+  Older sounds use Stereo. Mono input ignores channel choices. Older
+  plug-ins can ignore the channel choices in newer files. Keep copies.
+• Choose Settings > User Guide. Search for Mid/Side basics, Band Solo
+  or Soften wide reverb. Show me walks through a silent example.
+
+Other changes since 1.0
+• Store up to 26 snapshots per instance. Compare two at a time, save
+  pairs and pin favourites. Manage changes order, colour and locks.
+  Actions can duplicate a selection or remove unused, unlocked sounds.
+• Choose a style and zoom level. Use Help for the guided tour.
+• A dashed EQ curve shows where a drag started. Adjust Q to see the
+  range of changes in the combined response. Hover over the other
+  snapshot to compare its EQ without switching sounds.
+• The Saturation panel shows how a -12 dBFS example changes with
+  Drive, Asymmetry, Wet level and Mix. It does not measure your track.
+• Changes measures a short passage on request. Freeze pauses the display.
+• Use Undo, Redo or the history arrow for up to 100 sound and snapshot
+  edits per instance. Ctrl+Z goes back. Ctrl+Y and Ctrl+Shift+Z go
+  forward when the host passes them through. Reloading clears history.
+  Undo does not change library files or the shared oversampling setting.
+• Search Presets and browse with the arrow keys. The EQ preview is
+  silent. EQ difference subtracts the snapshot curve from the preset.
+  Use New snapshot to keep your current sound, or Load into... to
+  replace an unlocked slot. The preset does not set oversampling.
+• Click Saturation to show or hide its controls. Use ON/OFF below it
+  to switch the effect. Pre means before EQ and Post means after EQ.
+  The percentage is Mix. Dry means that Mix is zero.
+• Match Level compares three seconds of input and processed audio before
+  Output. Replay the same phrase and use Preview match to temporarily
+  lower the louder side. Use Hear input and Hear processed to compare.
+  Settings and automation stay unchanged. Stop preview before recording
+  or rendering in real time. Offline rendering disables preview when
+  the host reports it. The comparison does not limit peaks.
+• Fresh sounds start at the selected Output level. A flat EQ with
+  saturation off at 1x passes the input unchanged at 0 dB Output.
+• Updated filter response and saturation handling for new sounds.
+  Older sounds retain their compatibility settings. Compare transitions
+  and peak levels before using a new sound in an existing mix.
+• Preset files contain one sound. They do not transfer the entire
+  snapshot collection, pair shortcuts or host automation.
+
+Working safely
+If Output muted appears, stop playback and reduce your monitoring level.
+Read Details before resuming. If Check export appears, inspect the render
+and export again after correcting the cause. Hosts handle offline rendering
+and shortcuts differently. Always check the finished audio. With many
+instances, check the CPU load at high oversampling factors.
+
+Oversampling and parallel routing
+Stop playback, then click the multiplier to choose a rate and filter.
+During playback, recording or export, the menu keeps the current settings.
+Nothing is queued. Make your choice again after stopping.
+Low Latency keeps the original sound and is used by older projects.
+With a separate dry track, high frequencies may partially cancel.
+Try Linear Phase with host delay compensation for parallel mixing.
+The menu shows the added delay. Listen for pre-ringing on sharp attacks.
+EQ bands still have their own phase response. At 1x neither filter runs.
+Both choices are saved with the instance and shared by its snapshots.
+Export uses the same settings. Press Escape to close the menu.
+
+Uninstalling or returning to 1.0
+Close the host, move the entire 2.0 folder out of the scan path and
+keep your presets. To return to 1.0, restore the exact original plug-in.
+Rescan and reopen the untouched original song. Keep new projects and
+presets separately. Older versions may discard newer settings when saving.
+Preserve any presets created since the backup before restoring library files.

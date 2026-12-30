@@ -1,0 +1,57 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "windows-vs2026",
+      "displayName": "Windows x64 (Visual Studio 2026)",
+      "generator": "Visual Studio 18 2026",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/out/plugin"
+    },
+    {
+      "name": "windows-release",
+      "displayName": "Windows Release (Ninja)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/ninja-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "windows-debug",
+      "displayName": "Windows Debug (Ninja)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/out/ninja-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "vst3",
+      "configurePreset": "windows-vs2026",
+      "configuration": "Release",
+      "targets": [
+        "SuzEQ_VST3"
+      ],
+      "jobs": 1
+    },
+    {
+      "name": "release",
+      "configurePreset": "windows-release",
+      "targets": [
+        "SuzEQ_VST3"
+      ],
+      "jobs": 1
+    },
+    {
+      "name": "debug",
+      "configurePreset": "windows-debug",
+      "targets": [
+        "SuzEQ_VST3"
+      ],
+      "jobs": 1
+    }
+  ]
+}

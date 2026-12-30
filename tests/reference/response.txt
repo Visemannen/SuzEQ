@@ -1,0 +1,152 @@
+SuzEQ 1.0.0 / Wiseman
+Band 12 Frequency = 544.3 Hz
+Band 12 Gain = -0.00 dB
+Band 12 Q = 0.707
+Band 12 Type = Bell
+Band 12 Slope = 12 dB/oct
+Band 12 On = On
+Output Gain = -0.00 dB
+Show Pre-EQ Spectrum = On
+Show Post-EQ Spectrum = On
+Saturation On = Off
+Saturation Drive = 0.0
+Saturation Mix = 1.00
+Saturation Output = 0.0
+Saturation Character = 0.00
+Saturation Pre-EQ = Off
+Bypass = Off
+Flat bad=0/4800 rmsGain_dB=-0.0000004 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+Bell+6 bad=0/4800 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+Bell+6 restored bad=0/4800 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+Off bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+Off after reprepare bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+LowCut slopeIndex=0 @1k bad=0/4800 rmsGain_dB=-6.0205999 dc=0.0000000 peak=0.0500000 maxDiff=0.1398939
+LowCut slopeIndex=0 stopband bad=0/4800 rmsGain_dB=-36.4379654 dc=0.0000000 peak=0.0015068 maxDiff=0.1008568
+LowCut slopeIndex=1 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=0.0000000 peak=0.0707107 maxDiff=0.1223813
+LowCut slopeIndex=1 stopband bad=0/4800 rmsGain_dB=-24.1225203 dc=0.0000000 peak=0.0062212 maxDiff=0.1058372
+LowCut slopeIndex=2 @1k bad=0/4800 rmsGain_dB=-6.0205999 dc=0.0000000 peak=0.0500000 maxDiff=0.1398939
+LowCut slopeIndex=2 stopband bad=0/4800 rmsGain_dB=-36.4379654 dc=0.0000000 peak=0.0015068 maxDiff=0.1008568
+LowCut slopeIndex=3 @1k bad=0/4800 rmsGain_dB=-3.0103000 dc=-0.0000000 peak=0.0707107 maxDiff=0.1707107
+LowCut slopeIndex=3 stopband bad=0/4800 rmsGain_dB=-48.2114237 dc=0.0000000 peak=0.0003885 maxDiff=0.0996926
+LowCut slopeIndex=4 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=-0.0000000 peak=0.0707107 maxDiff=0.1223813
+LowCut slopeIndex=4 stopband bad=0/4800 rmsGain_dB=-72.3170375 dc=0.0000000 peak=0.0000242 maxDiff=0.1000136
+LowCut slopeIndex=5 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=-0.0000000 peak=0.0707107 maxDiff=0.0292893
+LowCut slopeIndex=5 stopband bad=0/4800 rmsGain_dB=-96.4227065 dc=0.0000000 peak=0.0000015 maxDiff=0.0999996
+LowCut slopeIndex=6 @1k bad=0/4800 rmsGain_dB=-3.0102998 dc=-0.0000000 peak=0.0707107 maxDiff=0.1707107
+LowCut slopeIndex=6 stopband bad=0/4800 rmsGain_dB=-144.0228764 dc=0.0000000 peak=0.0000000 maxDiff=0.1000000
+LowCut slopeIndex=7 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=-0.0000000 peak=0.0707107 maxDiff=0.0292893
+LowCut slopeIndex=7 stopband bad=0/4800 rmsGain_dB=-152.8404942 dc=0.0000000 peak=0.0000000 maxDiff=0.1000000
+HighCut slopeIndex=0 @1k bad=0/4800 rmsGain_dB=-6.0205999 dc=-0.0000000 peak=0.0500000 maxDiff=0.1398939
+HighCut slopeIndex=0 stopband bad=0/4800 rmsGain_dB=-36.9592870 dc=0.0000000 peak=0.0014158 maxDiff=0.1007925
+HighCut slopeIndex=1 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=0.0000000 peak=0.0707107 maxDiff=0.1223813
+HighCut slopeIndex=1 stopband bad=0/4800 rmsGain_dB=-24.4764437 dc=0.0000000 peak=0.0058857 maxDiff=0.1056054
+HighCut slopeIndex=2 @1k bad=0/4800 rmsGain_dB=-6.0205999 dc=-0.0000000 peak=0.0500000 maxDiff=0.1398939
+HighCut slopeIndex=2 stopband bad=0/4800 rmsGain_dB=-36.9592870 dc=0.0000000 peak=0.0014158 maxDiff=0.1007925
+HighCut slopeIndex=3 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=-0.0000000 peak=0.0707107 maxDiff=0.1707107
+HighCut slopeIndex=3 stopband bad=0/4800 rmsGain_dB=-48.9219012 dc=0.0000000 peak=0.0003554 maxDiff=0.0997138
+HighCut slopeIndex=4 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=-0.0000000 peak=0.0707107 maxDiff=0.1223813
+HighCut slopeIndex=4 stopband bad=0/4800 rmsGain_dB=-73.3827686 dc=0.0000000 peak=0.0000213 maxDiff=0.1000124
+HighCut slopeIndex=5 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=-0.0000000 peak=0.0707107 maxDiff=0.0292893
+HighCut slopeIndex=5 stopband bad=0/4800 rmsGain_dB=-97.8436911 dc=0.0000000 peak=0.0000013 maxDiff=0.0999996
+HighCut slopeIndex=6 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=-0.0000000 peak=0.0707107 maxDiff=0.1707107
+HighCut slopeIndex=6 stopband bad=0/4800 rmsGain_dB=-146.7655368 dc=-0.0000000 peak=0.0000000 maxDiff=0.1000000
+HighCut slopeIndex=7 @1k bad=0/4800 rmsGain_dB=-3.0102999 dc=0.0000000 peak=0.0707107 maxDiff=0.0292893
+HighCut slopeIndex=7 stopband bad=0/4800 rmsGain_dB=-195.6873820 dc=-0.0000000 peak=0.0000000 maxDiff=0.1000000
+type=3 gain=-12 Q10 bad=4800/4800
+back to 0 Q0.707 bad=4800/4800
+type=3 gain=12 Q10 bad=4800/4800
+back to 0 Q0.707 bad=4800/4800
+type=3 gain=24 Q10 bad=4800/4800
+back to 0 Q0.707 bad=4800/4800
+type=4 gain=-12 Q10 bad=4800/4800
+back to 0 Q0.707 bad=4800/4800
+type=4 gain=12 Q10 bad=4800/4800
+back to 0 Q0.707 bad=4800/4800
+type=4 gain=24 Q10 bad=4800/4800
+back to 0 Q0.707 bad=4800/4800
+type=7 gain=-12 Q10 bad=0/4800 rmsGain_dB=0.0000000 dc=0.0000000 peak=0.0999930 maxDiff=0.1981280
+back to 0 Q0.707 bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+type=7 gain=12 Q10 bad=0/4800 rmsGain_dB=-0.0000000 dc=0.0000000 peak=0.0999930 maxDiff=0.1981280
+back to 0 Q0.707 bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+type=7 gain=24 Q10 bad=4800/4800
+back to 0 Q0.707 bad=4800/4800
+BP Q4 0 bad=0/4800 rmsGain_dB=12.0411982 dc=-0.0000000 peak=0.3999999 maxDiff=0.2999999
+BP Q4 +12 bad=0/4800 rmsGain_dB=12.0411982 dc=0.0000000 peak=0.3999999 maxDiff=0.2999999
+SAT 12dB char=0.000000 bad=0/4800 rmsGain_dB=-4.8950234 dc=-0.0000000 peak=0.2419833 maxDiff=0.2580167
+SAT 12dB char=0.000000 bad=0/4800 rmsGain_dB=-4.8950262 dc=0.0000000 peak=0.2419833 maxDiff=0.2580167 bin_18000.0000000Hz_dBFS=-26.5361284
+SAT 12dB char=1.000000 bad=0/4800 rmsGain_dB=-6.0424569 dc=-0.0243330 peak=0.2419833 maxDiff=0.3333928
+SAT 12dB char=1.000000 bad=0/4800 rmsGain_dB=-6.0425518 dc=-0.0243456 peak=0.2419833 maxDiff=0.3333928 bin_18000.0000000Hz_dBFS=-26.5112631
+OS=1 bell16k gain12 Q1 @10k bad=0/4800 rmsGain_dB=3.1235734 dc=0.0000000 peak=0.1431645 maxDiff=0.0793771
+OS=1 SAT 12dB @10k bad=0/4800 rmsGain_dB=-4.8950262 dc=0.0000000 peak=0.2419833 maxDiff=0.2580167 bin_6000.0000000Hz_dBFS=-64.7621408
+bench OS=1 bands=1
+bench OS=1 bands=24
+OS=2 bell16k gain12 Q1 @10k bad=0/4800 rmsGain_dB=5.4454439 dc=0.0000000 peak=0.1863004 maxDiff=0.2729029
+OS=2 SAT 12dB @10k bad=0/4800 rmsGain_dB=-5.0223687 dc=-0.0000000 peak=0.2801200 maxDiff=0.6411830 bin_6000.0000000Hz_dBFS=-64.6487265
+bench OS=2 bands=1
+bench OS=2 bands=24
+OS=4 bell16k gain12 Q1 @10k bad=0/4800 rmsGain_dB=5.9648675 dc=0.0000000 peak=0.1986941 maxDiff=0.1478237
+OS=4 SAT 12dB @10k bad=0/4800 rmsGain_dB=-5.0223889 dc=-0.0000000 peak=0.2790002 maxDiff=0.2271262 bin_6000.0000000Hz_dBFS=-141.2510274
+bench OS=4 bands=1
+bench OS=4 bands=24
+OS=8 bell16k gain12 Q1 @10k bad=0/4800 rmsGain_dB=6.0902078 dc=0.0000000 peak=0.2001548 maxDiff=0.1029986
+OS=8 SAT 12dB @10k bad=0/4800 rmsGain_dB=-5.0223950 dc=0.0000000 peak=0.2804451 maxDiff=0.2922417 bin_6000.0000000Hz_dBFS=-133.7399333
+bench OS=8 bands=1
+bench OS=8 bands=24
+OS=16 bell16k gain12 Q1 @10k bad=0/4800 rmsGain_dB=6.1212577 dc=0.0000000 peak=0.2021518 maxDiff=0.1064565
+OS=16 SAT 12dB @10k bad=0/4800 rmsGain_dB=-5.0223946 dc=0.0000000 peak=0.2796398 maxDiff=0.3811410 bin_6000.0000000Hz_dBFS=-140.4125539
+bench OS=16 bands=1
+bench OS=16 bands=24
+LowShelf +12 Q10 sr=44100 block=64 bad=3072/3072
+LowShelf +12 Q10 sr=44100 block=257 bad=12336/12336
+LowShelf +12 Q10 sr=44100 block=1024 bad=49152/49152
+LowShelf +12 Q10 sr=48000 block=64 bad=3072/3072
+LowShelf +12 Q10 sr=48000 block=257 bad=12336/12336
+LowShelf +12 Q10 sr=48000 block=1024 bad=49152/49152
+LowShelf +12 Q10 sr=96000 block=64 bad=3072/3072
+LowShelf +12 Q10 sr=96000 block=257 bad=12336/12336
+LowShelf +12 Q10 sr=96000 block=1024 bad=49152/49152
+LowShelf +12 Q10 sr=192000 block=64 bad=3072/3072
+LowShelf +12 Q10 sr=192000 block=257 bad=12336/12336
+LowShelf +12 Q10 sr=192000 block=1024 bad=49152/49152
+mono->1 L=0.1250000
+mono->2 L=0.1250000 R=0.0000000
+Notch @1k bad=0/4800 rmsGain_dB=-153.4311399 dc=-0.0000000 peak=0.0000000 maxDiff=0.1000000
+SAT POST Bell+6 bad=0/4800 rmsGain_dB=-3.7548584 dc=-0.0000000 peak=0.2510104 maxDiff=0.2489896
+SAT PRE Bell+6 bad=0/4800 rmsGain_dB=1.0211071 dc=0.0000000 peak=0.5182930 maxDiff=0.0888146
+SAT dry Bell+6 bad=0/4800 rmsGain_dB=5.9999989 dc=-0.0000000 peak=0.9976311 maxDiff=0.4976311
+LowShelf +12 Q10 OS=1 bad=4800/4800
+disabled after invalid bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+LowShelf +12 Q10 OS=2 bad=4800/4800
+disabled after invalid bad=4800/4800
+LowShelf +12 Q10 OS=4 bad=4800/4800
+disabled after invalid bad=4800/4800
+LowShelf +12 Q10 OS=8 bad=4800/4800
+disabled after invalid bad=4800/4800
+LowShelf +12 Q10 OS=16 bad=4800/4800
+disabled after invalid bad=4800/4800
+before off-state recall bad=0/4800 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+off reference bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+Band 12 On after recall: Off
+after off-state recall without reprepare bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+before off-state recall bad=0/4800 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+off reference bad=0/4800 rmsGain_dB=0.0000000 dc=-0.0000000 peak=0.1000000 maxDiff=0.0000000
+Band 12 On after recall: Off
+after off-state recall + reprepare bad=0/4800 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+type=1
+cut 18k @1k bad=0/4800 rmsGain_dB=-157.5061437 dc=-0.0000000 peak=0.0000000 maxDiff=0.1000000
+cut sweep 18k to 40 @1k bad=0/9600 rmsGain_dB=1.5508219 dc=-0.0037938 peak=0.2509582 maxDiff=0.3408329
+cut sweep 40 to 18k @1k bad=0/9600 rmsGain_dB=-13.5362479 dc=0.0001000 peak=0.0994116 maxDiff=0.1868516
+type=2
+cut 18k @1k bad=0/4800 rmsGain_dB=0.0000000 dc=0.0000000 peak=0.0999884 maxDiff=0.0276112
+cut sweep 18k to 40 @1k bad=0/9600 rmsGain_dB=-0.1450954 dc=-0.0062741 peak=0.2860713 maxDiff=0.3850077
+cut sweep 40 to 18k @1k bad=0/9600 rmsGain_dB=-0.2914585 dc=-0.0000896 peak=0.1089375 maxDiff=0.1903431
+Bell+6 sr=44100 bad=0/6144 rmsGain_dB=5.9999991 dc=0.0000000 peak=0.1995262 maxDiff=0.0995262
+Bell+6 sr=48000 bad=0/6144 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+Bell+6 sr=96000 bad=0/6144 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+Bell+6 sr=192000 bad=0/6144 rmsGain_dB=5.9999990 dc=-0.0000000 peak=0.1995262 maxDiff=0.0995262
+shelf=3 +12 Q=0.707000 bad=0/4800 rmsGain_dB=5.9999995 dc=0.0000000 peak=0.1994984 maxDiff=0.1452239
+shelf=3 +12 Q=4.000000 bad=0/4800 rmsGain_dB=5.9999996 dc=0.0000000 peak=0.1994765 maxDiff=0.2708619
+shelf=3 +12 Q=6.000000 bad=4800/4800
+shelf=4 +12 Q=0.707000 bad=0/4800 rmsGain_dB=5.9999996 dc=0.0000000 peak=0.1994984 maxDiff=0.1452239
+shelf=4 +12 Q=4.000000 bad=0/4800 rmsGain_dB=5.9999995 dc=0.0000000 peak=0.1994765 maxDiff=0.2708619
+shelf=4 +12 Q=6.000000 bad=4800/4800
