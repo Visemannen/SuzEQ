@@ -26,7 +26,7 @@ jobs:
       - name: Collect the website
         run: |
           mkdir public
-          cp index.html guide.html amber.css frames.js tour.js public/
+          cp index.html guide.html favicon.ico favicon.svg amber.css frames.js tour.js public/
           cp -R frames public/
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
