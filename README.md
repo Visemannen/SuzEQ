@@ -1,52 +1,67 @@
-# SuzEQ 2.0.0
+<h1 align="center">SuzEQ</h1>
 
-SuzEQ is a 24-band parametric EQ for Windows x64 VST® 3 hosts. Each band can process Stereo, Mid or Side. Hold Solo to hear a band, compare settings with snapshots and use Match Level to check a change at a similar loudness.
+<p align="center"><strong>Free 24-band parametric EQ for Windows · VST® 3</strong></p>
+<p align="center">Find a ringing note by ear, give a vocal more room or soften the edges of a wide reverb.<br>Shape the tone of a single track, a bus or your whole mix.</p>
 
-[Download SuzEQ for Windows](https://github.com/Visemannen/SuzEQ/releases/tag/v2.0.0) · [Explore all six skins](https://visemannen.github.io/SuzEQ/) · [Online guide](https://visemannen.github.io/SuzEQ/guide.html)
+<p align="center">
+  <a href="https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/Install-SuzEQ.exe"><img src="docs/visual-20/setup.svg" width="216" alt="Download Windows installer (.exe)"></a>
+  <a href="https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SuzEQ-2.0-Windows-x64-manual.zip"><img src="docs/visual-20/manual.svg" width="216" alt="Download the VST3 folder (.zip)"></a>
+  <a href="https://visemannen.github.io/SuzEQ/"><img src="docs/visual-20/tour.svg" width="216" alt="Visit the SuzEQ website and play the tour"></a>
+</p>
 
-Choose the [installer](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/Install-SuzEQ.exe) for all users or the [manual ZIP](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SuzEQ-2.0-Windows-x64-manual.zip). Both contain the same plug-in. The installer is unsigned and needs administrator approval and .NET Framework 4.x. Windows may show an unknown publisher. Back up your plug-in and projects before upgrading.
+<p align="center"><a href="#install">How to install</a> · <a href="https://visemannen.github.io/SuzEQ/guide.html">Illustrated guide</a> · <a href="https://github.com/Visemannen/SuzEQ/releases/latest">Release notes</a> · <a href="https://discord.com/invite/PeJfSu767P">Discord</a></p>
 
-[SHA-256 checksums](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SHA256.txt) · [Matching source](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SuzEQ-2.0-Source.zip) · [User guide](docs/SuzEQ-2.0-User-Guide.md) · [Upgrade and recovery](release/Read%20me.txt) · [Contact Wiseman on Discord](https://discord.com/invite/PeJfSu767P)
+![SuzEQ in Classic with the live spectrum behind four EQ bands](docs/visual-20/classic.png)
 
-<img src="assets/VST.png" alt="VST® Compatible" width="92">
+## Shape a sound
 
-VST is a registered trademark of Steinberg Media Technologies GmbH.
+The left side of the graph is bass. The right side is treble. The moving spectrum shows where the energy in your track is. The curve shows what the EQ does to it. Above the centre line you add level, below it you take level away.
 
-## Build the plug-in
+Double-click an empty spot to add a band. Drag left or right to choose the **frequency**, then up or down to set the **gain**. Turn **Q** up to focus on a narrow range, or down for a broader change. Use as few or as many of the 24 bands as you need.
 
-Use a short local path on Windows x64. The tested toolchain uses Visual Studio 2026 Build Tools with Desktop development with C++, MSVC 19.51, a Windows SDK, CMake 4.3.1 and Python 3.14. Run on a CPU with AVX2 and the Microsoft Visual C++ x64 runtime. No network connection or separate JUCE checkout is needed for the build.
+| What you hear | What to try |
+| --- | --- |
+| A whistle on a guitar note | Add a **Bell** near the pitch. Click the point, hold **Solo** and drag slowly sideways at a comfortable volume. Release Solo, make a small cut and listen in the full mix. |
+| Rumble below a vocal | Choose **Low Cut**. Raise the frequency until the voice starts to thin out, then ease it back. |
+| A dull backing vocal | Try a **High Shelf** around 10 kHz. Start with a 1 dB lift and listen to the S sounds. |
 
-From the repository root in PowerShell, run
+## Keep the vocal clear
 
-~~~powershell
-.\Build-SuzEQ.cmd
-~~~
+Each band can work on the whole stereo signal, the **Mid** (what the left and right channels share) or the **Side** (the difference between them). Click a point on the curve to choose. Other bands keep their own settings.
 
-This checks the JUCE files, documentation and notices, then runs the `windows-vs2026` configure preset and the `vst3` build preset. The resulting plug-in is the whole folder at `out/plugin/SuzEQ_artefacts/Release/VST3/SuzEQ.vst3`. Both files under Contents are required. The build leaves the bundle in place without installing or registering it.
+For a bright, wide reverb behind a centred vocal, try a **Side** Bell at **6 kHz**, **−2 dB**, **Q 1**. Hold **Solo** to hear the area you picked. Release it and listen for a softer tail while the centre stays clear. If both channels are identical, the Side signal is silent.
 
-## Test and package locally
+![Selecting a band's channel and auditioning it in the Walnut skin](docs/visual-20/channels.png)
 
-~~~powershell
-python -B tests/run.py --strict
-python -B release/package.py
-python -B release/package.py --verify
-~~~
+## Compare two ideas
 
-The [test suite](tests/README.md) builds a test host, a standalone target and processor checks. Packaging creates a local ZIP, an unpacked copy and SHA-256 checksums under `out/release/`. Run the verification command to recheck an existing package. A build may produce a different binary hash on another run. The ZIP contains the plug-in, an offline guide, upgrade instructions, the licence and notices. Keep the matching source available with any binary distribution.
+1. **Keep the first sound.** Click **+ New snapshot** to make a copy. Try a different curve on the copy. Loop the same phrase and use the double arrow to switch between the two sounds.
+2. **Check the level.** For the sound you are listening to, open **Match level** and choose **Measure 3 s**. Replay the phrase and choose **Preview match**. Switch between **Hear input** and **Hear processed** to judge the EQ without a jump in loudness.
+3. **Listen in the mix.** Stop the preview. Bring the other tracks back and check the change in a quiet verse as well as a busy chorus. Release Solo and stop previews before recording or exporting.
 
-## Windows installer and manual ZIP
+## Add a little colour
 
-Follow the [installer build and verification instructions](release/installer/BUILD.md) to create the two Windows downloads from the same VST3 bundle. The [installation guide](release/installer/README.md) covers upgrades, optional backups, removal and restoring a previous version. The installer is unsigned.
+Open **Saturation** to see its controls. The switch below turns the effect on. Raise **Drive** for more harmonics, then use **Mix** to blend them in. Try **Before EQ** to shape the harmonics afterwards, or **After EQ** to let your boosts and cuts decide what hits the saturation stage.
 
-## Compatibility
+![The Folio skin with the Saturation panel open, showing Drive, Mix, Asymmetry and Wet level](docs/visual-20/folio.png)
 
-The regular 2.0 plug-in keeps the original SuzEQ VST3 identity and 154 parameters. A host may load it in older projects. Back up the original plug-in, projects and presets first. Check sound, automation and rendered audio on copies before saving. Keep separate Test builds for projects that use them. Older versions can discard new settings such as band channel choices.
+Click the **SuzEQ** name to change skins, or [preview all six on the website](https://visemannen.github.io/SuzEQ/). Click **?** for the built-in guide and use **Show me** to locate a control. The symbol and **About** in the top left open the version, licence and Discord link.
 
-Release Solo and stop level previews before recording or real-time export. Check CPU use at high oversampling factors and verify host delay compensation on parallel paths. If a host shortcut does not work with the editor focused, try it with focus in the project window. Automated checks cannot establish compatibility with every host or audio device.
+## Install
 
-## Source and licence
+**Windows x64** · A 64-bit VST3 host, an AVX2-capable processor and the [Microsoft Visual C++ x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) are required. SuzEQ runs inside your audio software. Close it before installing and choose **one** option.
 
-SuzEQ is licensed under [AGPL-3.0-only](LICENSE) and comes without warranty. See the [copyright and modification notice](NOTICE.md), [JUCE licence](third_party/JUCE/LICENSE.md) and [third-party notices](release/Third-party%20notices.txt).
+| Download | How to use it |
+| --- | --- |
+| [**Windows installer (.exe)**](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/Install-SuzEQ.exe) | Guided installation for all users. Requires administrator approval and .NET Framework 4.x. The installer is **unsigned** and Windows may show an unknown publisher. |
+| [**Manual VST3 (.zip)**](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SuzEQ-2.0-Windows-x64-manual.zip) | Extract the ZIP and copy the **entire** `SuzEQ.vst3` folder, including `Contents`, into your VST3 location, usually `C:\Program Files\Common Files\VST3`. Follow the included README for a per-user installation. |
 
-The [source](source/) builds against a Windows-oriented subset of JUCE 8.0.12, including its VST3 SDK. The [manifest](third_party/JUCE.sha256) lists every supplied JUCE file. [SuzEQView.cmake](cmake/SuzEQView.cmake) checks the original wrapper and generates an adapted copy in the build directory. Use the bundled tree with these presets.
+Open your host, rescan plug-ins if needed and insert **SuzEQ** as an effect on an audio track.
 
+**Upgrading?** Back up your projects, presets and current plug-in first. Version 2.0.0 keeps the original plug-in ID, so older sessions can load it. Check copies of your projects before saving. Keep separate Test builds for songs that use them. Read the [upgrade and recovery instructions](release/installer/README.md) before switching installation methods.
+
+[SHA-256 checksums](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SHA256.txt) · [Matching source ZIP](https://github.com/Visemannen/SuzEQ/releases/download/v2.0.0/SuzEQ-2.0-Source.zip) · [Build instructions](BUILD.md) · [Licence](LICENSE) · [Third-party notices](release/Third-party%20notices.txt)
+
+<img src="assets/VST.png" alt="VST Compatible" width="92">
+
+Copyright © 2026 Shaun Wiseman. SuzEQ is free software under AGPL-3.0-only and comes without warranty. VST is a registered trademark of Steinberg Media Technologies GmbH.
